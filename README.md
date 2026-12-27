@@ -54,3 +54,8 @@ A motor-driven mesh conveyor collects floating waste and transfers it into the c
 - Solar-powered operation.
 - Improved waste detection.
 
+## 🎥 Project Demonstration
+
+Watch our hardware prototype in action:
+
+[▶ Watch the Floating Garbage Collection Boat Demo](https://youtube.com/shorts/WvyUXBE4eE0?feature=share)
